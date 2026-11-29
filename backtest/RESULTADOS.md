@@ -45,7 +45,11 @@ Control al azar (8 semillas, unas 198 operaciones cada una, mismas salidas del E
 5. Muestra chica: 77 operaciones en un año, unas 6.5 al mes. La diferencia contra el control al azar es de 0.097 R, cerca de 2 desviaciones; no alcanza para afirmar nada.
 6. El control al azar sin trailing dio +0.073 R cuando debería dar cerca de cero o negativo. Puede ser azar (2.4 desviaciones) o un sesgo del simulador. Se toma como margen de error del método: ±0.07 R.
 
-## Qué falta para decidir
+## Cierre
+
+Cerrado el 29/11/2026 por decisión de Antonio con este resultado, sin correr la prueba de ticks reales.
+
+## Qué habría faltado para decidir con certeza
 
 - Compilar el EA y correrlo en el Strategy Tester de MT5 con ticks reales de Axi, mismo periodo.
 - Si ahí la esperanza por operación no supera al control por un margen claro, se cierra.
