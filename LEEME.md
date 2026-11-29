@@ -23,7 +23,7 @@ Solo se evalúa sobre velas cerradas (índice 1) y una sola vez por vela.
 
 | Candado | Input | Estado por defecto |
 |---|---|---|
-| Pérdida diaria máxima (% del balance al inicio del día) | `InpMaxDailyDrawdownPercent` | 5 %, detiene entradas hasta el día siguiente |
+| Pérdida diaria máxima (% del balance al inicio del día) | `InpMaxDailyDrawdownPercent` | 5 %, detiene entradas hasta el día siguiente. **v1.01: no enclava y las posiciones siguen abiertas, así que el peor caso real es 5 % + 1 SL por instancia + deslizamiento (hallazgo 1 y 18 de la bitácora)** |
 | Pérdida desde el pico de equity | `InpMaxGlobalDrawdownPercent` | 12 %, detiene el EA hasta rearme manual |
 | Cierre de posiciones al tocar el candado global | `InpCloseAllOnGlobalLimit` | activado |
 | Riesgo por operación con techo absoluto | `InpRiskPercentPerTrade` / `InpMaxRiskPercentCap` | 1 % / 2 % |
